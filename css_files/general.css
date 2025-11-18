@@ -1,0 +1,262 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: unset;
+    overflow-x: hidden;
+
+}
+header{
+    background-color: #23a3b1;
+    height: 18vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0% 0%;
+}
+a{
+    color: unset;
+    text-decoration: none;
+    
+}
+.center-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.title_searchbar,
+ .cart_user_account{
+    margin-left: 6%;
+
+}
+ul{
+    list-style-type: none;
+    font-weight: bolder;
+}
+.title_searchbar ul{
+    font-family: inter;
+    font-size: normal;
+    font-weight: bolder;
+    margin-left: 10%;
+    white-space: nowrap;
+}
+.title_searchbar form{
+    margin-left: 40%;
+    align-items: center;
+    position: relative;
+    display: flex;
+
+}
+.title_searchbar input [type="text"]{
+    border-radius: 5px;
+    width: 18em;
+}
+.title_searchbar input::placeholder{
+    color: #000000;
+}
+.title_searchbar input[placeholder]{
+    font-weight: 1000;
+    font-family: inter;
+    font-style: normal;
+    font-size: 1.5rem;
+    padding: 2%;
+    border: unset;
+}
+.title_searchbar button{
+    position: absolute;
+    right: 0%;
+    font-size: 2rem;
+    color: #818181;
+    border: unset;
+    background-color: unset;
+}
+.fa-user-plus{
+    padding: 2%;
+    font-size: 2rem;
+}
+.fa-cart-shopping{
+    padding: 2%;
+    font-size: 2rem;
+}
+
+
+.main_menu{
+    background: black;
+    width: 100%;
+    height: 35px;
+    display: flex;
+    padding: 1%;
+}
+.main_menu ul{
+    display: flex;
+    width: 100%;
+    margin: 0%;
+    padding: 0%;
+    justify-content: center;
+    justify-content: space-evenly;
+    
+    
+}
+.color_white{
+    color: white;
+}
+.bg_color_black{
+    background-color: black;
+
+}
+.main_menu a{
+    text-decoration: none;
+    font-family: inter;
+
+}
+.intro{
+    margin: 60px;
+    font-size: 1.2em;
+    font-weight: bold;
+
+}
+.cosmology{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 80px;
+    font-family: 'Times New Roman',serif;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+.image-container img{
+    width: 350px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.text-container{
+    max-width: 600px;
+}
+.text-container h2{
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+.text-container p{
+    font-size: 1.1em;
+  text-align: justify;
+}
+.cosmology{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.text-container{
+    max-width: 90%;
+}
+.image-container img{
+    width: 80%;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  background-color: white;
+}
+
+
+.nav-section {
+  padding: 50px 0;
+}
+
+.nav-row {
+  margin: 20px 0;
+}
+
+.nav-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 15px 60px;
+  border-radius: 50px;
+  margin: 10px 40px;
+  font-size: 1.3em;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+/* Colors */
+.green { background-color: #2ba84a; }
+.teal { background-color: #25a7c5; }
+.purple { background-color: #c04dd6; }
+.blue { background-color: #3939d4; }
+
+
+.nav-btn:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #2ba7c4;
+  color: black;
+  padding: 40px 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.follow h2, .pay h2 {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Social Icons */
+.social-icons a {
+  color: black;
+  font-size: 2em;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: white;
+}
+
+/* Payment Image */
+.pay img {
+  width: 120px;
+  height: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-btn {
+    display: block;
+    margin: 15px auto;
+  }
+
+  .footer-content {
+    flex-direction: column;
+  }
+
+  .pay img {
+    margin-top: 20px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+    
